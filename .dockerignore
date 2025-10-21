@@ -1,0 +1,27 @@
+# Git and VCS
+.git
+.gitignore
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Notebooks and outputs
+*.ipynb_checkpoints
+out*
+out-*
+*.pt
+*.ckpt
+
+# Large data artifacts
+data/**/train.bin
+data/**/val.bin
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*.tmp
